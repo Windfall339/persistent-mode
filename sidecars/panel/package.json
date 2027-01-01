@@ -1,0 +1,5 @@
+{
+  "name": "persistent-mode-sidecar",
+  "private": true,
+  "type": "module"
+}

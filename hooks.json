@@ -1,0 +1,11 @@
+{
+  "persistent-mode-global-guard": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node scripts/stop_guard.mjs",
+        "timeout": 30
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "persistent-mode",
+  "displayName": "Persistent Mode",
+  "version": "0.1.0",
+  "description": "Workspace Persistent Mode (∞) control panel, per-conversation progress tracker, Stop Hook auto-verification & conflict detection for Google Antigravity.",
+  "author": {
+    "name": "Windfall339",
+    "url": "https://github.com/Windfall339"
+  },
+  "homepage": "https://github.com/Windfall339/persistent-mode",
+  "repository": "https://github.com/Windfall339/persistent-mode",
+  "logo": "logo.svg",
+  "suggestedPrompts": [
+    "打开 Persistent Mode 持续执行开关面板",
+    "开启持续模式，先在当前对话清单拆解任务并持续推进到验收通过",
+    "关闭持续模式并汇报当前进度"
+  ],
+  "keywords": [
+    "persistent",
+    "loop",
+    "stop-hook",
+    "progress",
+    "automation",
+    "sidecar"
+  ]
+}

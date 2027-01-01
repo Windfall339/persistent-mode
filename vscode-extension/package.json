@@ -1,0 +1,29 @@
+{
+  "name": "persistent-toggle",
+  "displayName": "Persistent Mode Toggle",
+  "description": "Status bar toggle and quick configurator for workspace Persistent Mode (.agents/persistent/state.json).",
+  "version": "0.1.0",
+  "publisher": "local-persistent",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "persistentToggle.toggle",
+        "title": "Persistent Mode: Toggle ON/OFF"
+      },
+      {
+        "command": "persistentToggle.configure",
+        "title": "Persistent Mode: Configure Options"
+      }
+    ]
+  }
+}
