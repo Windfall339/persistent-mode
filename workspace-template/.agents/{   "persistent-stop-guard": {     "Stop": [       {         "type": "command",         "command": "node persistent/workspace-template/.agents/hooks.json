@@ -1,0 +1,11 @@
+{
+  "persistent-stop-guard": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node persistent/stop_guard.mjs",
+        "timeout": 30
+      }
+    ]
+  }
+}
