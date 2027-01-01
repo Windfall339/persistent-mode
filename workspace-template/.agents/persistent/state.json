@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "max_retries": 5,
+  "progress_dir": ".agents/persistent/progress",
+  "progress_file": "",
+  "verify_cmd": "",
+  "conversation_id": "",
+  "started_at": ""
+}
